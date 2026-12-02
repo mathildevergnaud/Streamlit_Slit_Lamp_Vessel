@@ -1,27 +1,26 @@
-# Shared dependencies (everything except PyTorch)
- 
 # --- App ---
-streamlit==1.40.0
+streamlit==1.68.0
 streamlit-option-menu==0.4.0
  
-# --- Deep learning (torch itself is installed by requirements.txt / requirements-gpu.txt) ---
-monai==1.4.0
-lightning==2.4.0
-torchmetrics==1.5.2
+# --- Deep learning (torch is installed by requirements.txt / requirements-gpu.txt) ---
+monai==1.6.2
+lightning==2.6.6
+torchmetrics==1.9.0
  
 # --- Image processing ---
 opencv-python-headless==4.10.0.84
-scikit-image==0.24.0
-pillow==10.4.0
-tifffile==2024.9.20
-imageio==2.36.0
+scikit-image==0.26.0
+pillow==13.0.0
+tifffile==2026.11.26
+imageio==2.38.2
  
 # --- Scientific stack ---
-numpy==1.26.4
-scipy==1.13.1
-pandas==2.2.3
-scikit-learn==1.5.2
+numpy==2.5.5
+scipy==1.18.1
+pandas==3.1.2
+scikit-learn==1.9.1
 pyarrow<25
+ 
 
 #torch>=2.0.0
 #torchvision>=0.15.0
