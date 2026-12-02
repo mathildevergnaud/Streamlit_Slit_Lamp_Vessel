@@ -2,7 +2,7 @@
 # Local users with an NVIDIA GPU: use requirements-gpu.txt instead.
 --extra-index-url https://download.pytorch.org/whl/cpu
  
-torch==2.4.1+cpu
-torchvision==0.19.1+cpu
+torch==2.15.0+cpu
+torchvision
  
--r requirements_base.txt
+-r requirements-base.txt
