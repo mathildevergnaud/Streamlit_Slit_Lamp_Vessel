@@ -204,8 +204,8 @@ def run(selected_image_key):
                 print("Checkpoint loaded successfully")
                 print("Checkpoint type:", type(checkpoint))
 
-    except Exception as e:
-        print("CHECKPOINT ERROR:", repr(e))
+            except Exception as e:
+                print("CHECKPOINT ERROR:", repr(e))
         
         im = torch.from_numpy(resized_img).permute(2, 0, 1).unsqueeze(0).to(device)
         
