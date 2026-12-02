@@ -1,0 +1,8 @@
+# Used by Streamlit Community Cloud (CPU only, no GPU available there).
+# Local users with an NVIDIA GPU: use requirements-gpu.txt instead.
+--extra-index-url https://download.pytorch.org/whl/cpu
+ 
+torch==2.4.1+cpu
+torchvision==0.19.1+cpu
+ 
+-r requirements-base.txt
