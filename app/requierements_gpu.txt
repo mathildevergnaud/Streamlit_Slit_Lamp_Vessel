@@ -1,0 +1,9 @@
+# Local install with an NVIDIA GPU (CUDA 12.1 build).
+# Usage: pip install -r requirements-gpu.txt
+# For another CUDA version, replace cu121 with cu118 or cu124 (check `nvidia-smi`).
+--extra-index-url https://download.pytorch.org/whl/cu121
+ 
+torch==2.4.1+cu121
+torchvision==0.19.1+cu121
+ 
+-r requirements-base.txt
